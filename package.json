@@ -1,0 +1,10 @@
+{
+  "name": "meta-capi-dedup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Server-side Meta Conversions API purchase events that deduplicate against the browser Pixel via a shared event_id",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
